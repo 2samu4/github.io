@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "it.samu4.basketstats",
+    "sha256_cert_fingerprints": ["INCOLLA:QUI:L:IMPRONTA:SHA-256:DI:PLAY:CONSOLE"]
+  }
+}]
